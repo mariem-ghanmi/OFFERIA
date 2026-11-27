@@ -1,0 +1,28 @@
+node_modules/
+target/
+uploads/
+SAUVEGARDES/
+SCRIPTS/.secrets-local.json
+.env
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+target/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
